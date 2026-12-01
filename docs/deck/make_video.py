@@ -59,7 +59,7 @@ LEAD, GAP, TAIL = 0.35, 0.30, 0.45
 LIMIT = {"full": 120.0, "short": 60.0}
 FPS = 30
 VIEW = (1536, 864)          # CSS px; at DPR 1.25 that is exactly 1920x1080, so app text reads like a 1080p screen
-REPO_URL = "github.com/Zawaer/datum"
+REPO_URL = "github.com/toivokallio/datum"
 
 SWISS_DOORS = "data/swiss_dwellings/site3387_bldg5238_floor23498.pdf"
 Q_DOORS = "How many doors (interior doors and entrance doors together) are drawn on this floor plan?"

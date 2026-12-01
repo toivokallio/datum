@@ -38,7 +38,7 @@ Quantity takeoff is still done by hand, because a general AI that gets a room ar
 
 **Honest limits:** piping label counts on scans can be off by one or two, baseboards on coarse scans come out low (window gaps read as doorways), a rough scan merging two rooms can miss a slab area, and free-text BIM questions (38 %).
 
-Technical details (models, routing, costs, licences, evaluation): [ARCHITECTURE.md](https://github.com/Zawaer/datum/blob/main/docs/ARCHITECTURE.md) · [RESULTS.md](https://github.com/Zawaer/datum/blob/main/docs/RESULTS.md)
+Technical details (models, routing, costs, licences, evaluation): [ARCHITECTURE.md](https://github.com/toivokallio/datum/blob/main/docs/ARCHITECTURE.md) · [RESULTS.md](https://github.com/toivokallio/datum/blob/main/docs/RESULTS.md)
 
 Built by Toivo and Rene at Junction 2026. MIT licensed.
 
@@ -98,7 +98,7 @@ A router sends each question to the cheapest method that answers it **exactly**:
 
 ### Architecture
 
-Two language models, never averaged: Claude Haiku 5.5 (free text, sheet type, text OCR cannot read) and our fine-tuned Qwen3-VL-8B (second opinion and narrow arbiter on scanned plans). A vector PDF, DXF or IFC is read without AI, so its answer costs $0. Models, costs, accuracy, licences: [docs/ARCHITECTURE.md](https://github.com/Zawaer/datum/blob/main/docs/ARCHITECTURE.md).
+Two language models, never averaged: Claude Haiku 5.5 (free text, sheet type, text OCR cannot read) and our fine-tuned Qwen3-VL-8B (second opinion and narrow arbiter on scanned plans). A vector PDF, DXF or IFC is read without AI, so its answer costs $0. Models, costs, accuracy, licences: [docs/ARCHITECTURE.md](https://github.com/toivokallio/datum/blob/main/docs/ARCHITECTURE.md).
 
 ### Built to be trusted
 
@@ -115,7 +115,7 @@ Python, FastAPI, IfcOpenShell, ezdxf, PyMuPDF (vector text and linework of PDF s
 ## Links
 
 - Demo: https://datum.toivo.dev
-- Source: https://github.com/Zawaer/datum
+- Source: https://github.com/toivokallio/datum
 - Video: https://youtu.be/0lAc7Zl9Shg (script: `docs/video.md`)
 - Deck: `docs/deck/deck.pdf`
 

@@ -2,7 +2,7 @@
 
 Ready-to-paste texts for the tech challenges we entered (locked list in [TRACKS.md](TRACKS.md)). Main challenge:
 Stoa, "Make Blueprints Talk". Numbers come from `README.md`, `docs/COSTS.md` and `analysis/infra.json`; sources are
-in the facts table of [VERDA.md](VERDA.md). Demo: https://datum.toivo.dev · Code: https://github.com/Zawaer/datum.
+in the facts table of [VERDA.md](VERDA.md). Demo: https://datum.toivo.dev · Code: https://github.com/toivokallio/datum.
 
 ---
 
@@ -36,7 +36,7 @@ Verda so far: $115.01 of our $217.12 build cost.
 second opinion adds $0.16 per 1,000 on one H100 (16,496 questions in 31 minutes). Next step: serve the model from Verda's autoscaling
 serverless containers (scale to zero, scale with load) and run re-checks of a whole drawing set, every revision, as batch jobs.
 
-Demo: https://datum.toivo.dev · Code: https://github.com/Zawaer/datum
+Demo: https://datum.toivo.dev · Code: https://github.com/toivokallio/datum
 
 ### Discord post (≤ 120 words)
 
@@ -46,7 +46,7 @@ dev. It ships as a second opinion to our detector: when both agree, answers are 
 swept a bigger detector plus VLM arbitration: the arbiter won, Finnish plans 85.1 % → 86.1 % ($30.80). An RTX
 PRO 6000 served the model live on users' uploads on Saturday. The demo runs on a CPU VM for $0.048/h. Whole
 system: 90.7 % on 25,420 test questions at $0.013 per 1,000.
-Demo: https://datum.toivo.dev · Code: https://github.com/Zawaer/datum
+Demo: https://datum.toivo.dev · Code: https://github.com/toivokallio/datum
 
 ---
 
@@ -71,7 +71,7 @@ text-to-speech.
 
 Our demo video is narrated with an ElevenLabs voice.
 
-Demo: https://datum.toivo.dev · Code: https://github.com/Zawaer/datum (`app/speak.py`, `/api/transcribe`, `/api/speak` in `app/server.py`)
+Demo: https://datum.toivo.dev · Code: https://github.com/toivokallio/datum (`app/speak.py`, `/api/transcribe`, `/api/speak` in `app/server.py`)
 
 ---
 
@@ -96,7 +96,7 @@ browser security headers (CSP, framing, permissions). Several are now regression
 Next step: fail the build when the SBOM contains a parser dependency with a known vulnerability, so we
 never ship a version that a drawing can attack.
 
-Build: https://github.com/Zawaer/datum/actions (CI on CRACI runners) · Code: https://github.com/Zawaer/datum
+Build: https://github.com/toivokallio/datum/actions (CI on CRACI runners) · Code: https://github.com/toivokallio/datum
 
 ---
 
